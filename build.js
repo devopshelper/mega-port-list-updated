@@ -24,7 +24,7 @@ async function main() {
 
   const groups = {};
   for (const r of nodes.filter(r => r.resolved).sort((a, b) => a.hostname.localeCompare(b.hostname)))
-    (groups[r.country_code] ||= { cc: r.country_code, country: r.country_name, count: 0, ips: [] }).ips.push(r.resolved);
+    (groups[r.country_code] ||= { cc: r.country_code, country: r.country_name, count: 0, ips: [] }).ips.push({ node: r.hostname, ip: r.resolved });
   const countries = Object.values(groups).map(g => ({ ...g, count: g.ips.length }))
     .sort((a, b) => a.country.localeCompare(b.country));
 
@@ -36,7 +36,7 @@ async function main() {
 
   fs.mkdirSync(OUT, { recursive: true });
   fs.writeFileSync(file, JSON.stringify(data, null, 1));
-  fs.writeFileSync(path.join(OUT, 'ips.txt'), countries.flatMap(c => c.ips).join('\n') + '\n');
+  fs.writeFileSync(path.join(OUT, 'ips.txt'), countries.flatMap(c => c.ips.map(x => x.ip)).join('\n') + '\n');
   fs.writeFileSync(path.join(OUT, 'index.html'),
     fs.readFileSync(path.join(__dirname, 'panel.html'), 'utf8').replace('<script>', '<script>window.STATIC = true;\n'));
   fs.writeFileSync(path.join(OUT, '.nojekyll'), '');

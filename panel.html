@@ -18,8 +18,9 @@
   summary img { width:24px; height:18px; border-radius:2px; }
   summary .n { margin-left:auto; color:var(--mut); }
   button { background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:3px 10px; font:inherit; font-size:12px; cursor:pointer; }
-  .ips { padding:0 12px 12px; display:grid; grid-template-columns:repeat(auto-fill, minmax(140px, 1fr)); gap:4px 12px;
+  .ips { padding:0 12px 12px; display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:4px 16px;
          font-family:ui-monospace, Consolas, monospace; font-size:13px; }
+  .node { color:var(--mut); display:inline-block; min-width:120px; }
 </style>
 </head>
 <body>
@@ -41,7 +42,7 @@ function toCountries(s) {
   if (s.countries) return s;
   const g = {};
   for (const p of s.relays.filter(p => p.active && p.resolved))
-    (g[p.cc] ||= { cc: p.cc, country: p.country, count: 0, ips: [] }).ips.push(p.resolved);
+    (g[p.cc] ||= { cc: p.cc, country: p.country, count: 0, ips: [] }).ips.push({ node: p.host, ip: p.resolved });
   const countries = Object.values(g).map(c => ({ ...c, count: c.ips.length })).sort((a, b) => a.country.localeCompare(b.country));
   return { updated: s.lastChange, port: 1080, countries };
 }
@@ -55,9 +56,9 @@ function onUpdate(s) {
         <img src="https://flagcdn.com/24x18/${esc(c.cc)}.png" alt="">
         <b>${esc(c.country)}</b>
         <span class="n">${c.count} nodes</span>
-        <button data-ips="${esc(c.ips.join('\n'))}">copy</button>
+        <button data-ips="${esc(c.ips.map(x => x.ip).join('\n'))}">copy</button>
       </summary>
-      <div class="ips">${c.ips.map(ip => `<span>${esc(ip)}</span>`).join('')}</div>
+      <div class="ips">${c.ips.map(x => `<span><span class="node">${esc(x.node)}</span> ${esc(x.ip)}</span>`).join('')}</div>
     </details>`).join('');
   $('total').textContent = data.countries.reduce((a, c) => a + c.count, 0);
   $('countries').textContent = data.countries.length;
