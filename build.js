@@ -35,7 +35,7 @@ async function main() {
   const data = { updated: changed ? new Date().toISOString() : old.updated, port: 1080, countries };
 
   fs.mkdirSync(OUT, { recursive: true });
-  fs.writeFileSync(file, JSON.stringify(data, null, 1));
+  fs.writeFileSync(file, JSON.stringify(data, null, 2));
   fs.writeFileSync(path.join(OUT, 'ips.txt'), countries.flatMap(c => c.ips.map(x => x.ip)).join('\n') + '\n');
   fs.writeFileSync(path.join(OUT, 'index.html'),
     fs.readFileSync(path.join(__dirname, 'panel.html'), 'utf8').replace('<script>', '<script>window.STATIC = true;\n'));
