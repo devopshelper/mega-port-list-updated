@@ -37,6 +37,10 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   fs.writeFileSync(file, JSON.stringify(data, null, 2));
   fs.writeFileSync(path.join(OUT, 'ips.txt'), countries.flatMap(c => c.ips.map(x => x.ip)).join('\n') + '\n');
+  // Xray / 3x-ui: paste into the "outbounds" array of the Xray config.
+  fs.writeFileSync(path.join(OUT, 'xray-outbounds.json'), JSON.stringify(countries.flatMap(c => c.ips.map(x => ({
+    tag: x.node, protocol: 'socks', settings: { servers: [{ address: x.ip, port: 1080 }] },
+  }))), null, 2));
   fs.writeFileSync(path.join(OUT, 'index.html'),
     fs.readFileSync(path.join(__dirname, 'panel.html'), 'utf8').replace('<script>', '<script>window.STATIC = true;\n'));
   fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
