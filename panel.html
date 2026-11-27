@@ -21,16 +21,22 @@
   .ips { padding:0 12px 12px; display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:4px 16px;
          font-family:ui-monospace, Consolas, monospace; font-size:13px; }
   .node { color:var(--mut); display:inline-block; min-width:120px; }
+  pre { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px; margin:8px 0 0; overflow:auto;
+        font-family:ui-monospace, Consolas, monospace; font-size:13px; }
 </style>
 </head>
 <body>
 <header>
   <h1><span id="dot" class="dot"></span>Proxy IPs</h1>
   <span class="mut"><b id="total">–</b> nodes · <b id="countries">–</b> countries · updated <span id="changed">–</span>
-    <button id="json">⬇ JSON</button></span>
+    <button id="view">{ } JSON</button> <button id="json">⬇ JSON</button></span>
 </header>
 <p class="mut">SOCKS5 · port 1080</p>
 <div id="list"></div>
+<div id="jsonbox" hidden>
+  <button id="copyjson">copy JSON</button>
+  <pre id="pre"></pre>
+</div>
 <script>
 const $ = id => document.getElementById(id);
 const t = iso => iso ? new Date(iso).toLocaleString([], { dateStyle: 'short', timeStyle: 'short' }) : '–';
@@ -63,6 +69,7 @@ function onUpdate(s) {
   $('total').textContent = data.countries.reduce((a, c) => a + c.count, 0);
   $('countries').textContent = data.countries.length;
   $('changed').textContent = t(data.updated);
+  $('pre').textContent = JSON.stringify(data, null, 2);
   setDot(s.lastError);
 }
 
@@ -72,6 +79,14 @@ $('list').onclick = e => {
   const b = e.target.closest('button'); if (!b) return;
   e.preventDefault();  // don't toggle the <details>
   navigator.clipboard.writeText(b.dataset.ips); b.textContent = '✓'; setTimeout(() => b.textContent = 'copy', 1000);
+};
+$('view').onclick = () => {
+  const show = $('jsonbox').hidden;
+  $('jsonbox').hidden = !show; $('list').hidden = show;
+  $('view').textContent = show ? '☰ List' : '{ } JSON';
+};
+$('copyjson').onclick = e => {
+  navigator.clipboard.writeText($('pre').textContent); e.target.textContent = '✓'; setTimeout(() => e.target.textContent = 'copy JSON', 1000);
 };
 $('json').onclick = () => {
   const a = document.createElement('a');
