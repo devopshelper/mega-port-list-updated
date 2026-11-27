@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proxy IPs</title>
+<style>
+  :root { --bg:#0f1115; --card:#171a21; --line:#262b35; --fg:#e6e8ec; --mut:#8a93a3; --ok:#3ecf8e; --bad:#ef5b5b; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:16px; background:var(--bg); color:var(--fg); font:14px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; }
+  header { display:flex; flex-wrap:wrap; gap:12px; align-items:baseline; justify-content:space-between; margin-bottom:12px; }
+  h1 { font-size:18px; margin:0; }
+  .mut { color:var(--mut); font-size:13px; }
+  .dot { display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--mut); margin-right:6px; }
+  .dot.live { background:var(--ok); } .dot.err { background:var(--bad); }
+  details { background:var(--card); border:1px solid var(--line); border-radius:8px; margin-bottom:8px; }
+  summary { padding:10px 12px; cursor:pointer; display:flex; align-items:center; gap:10px; }
+  summary img { width:24px; height:18px; border-radius:2px; }
+  summary .n { margin-left:auto; color:var(--mut); }
+  button { background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:3px 10px; font:inherit; font-size:12px; cursor:pointer; }
+  .ips { padding:0 12px 12px; display:grid; grid-template-columns:repeat(auto-fill, minmax(140px, 1fr)); gap:4px 12px;
+         font-family:ui-monospace, Consolas, monospace; font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span id="dot" class="dot"></span>Proxy IPs</h1>
+  <span class="mut"><b id="total">–</b> nodes · <b id="countries">–</b> countries · updated <span id="changed">–</span>
+    <button id="json">⬇ JSON</button></span>
+</header>
+<p class="mut">SOCKS5 · port 1080</p>
+<div id="list"></div>
+<script>window.STATIC = true;
+
+const $ = id => document.getElementById(id);
+const t = iso => iso ? new Date(iso).toLocaleString([], { dateStyle: 'short', timeStyle: 'short' }) : '–';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let data = null;
+
+// Local server sends the full relay list; GitHub Pages serves ips.json already grouped.
+function toCountries(s) {
+  if (s.countries) return s;
+  const g = {};
+  for (const p of s.relays.filter(p => p.active && p.resolved))
+    (g[p.cc] ||= { cc: p.cc, country: p.country, count: 0, ips: [] }).ips.push(p.resolved);
+  const countries = Object.values(g).map(c => ({ ...c, count: c.ips.length })).sort((a, b) => a.country.localeCompare(b.country));
+  return { updated: s.lastChange, port: 1080, countries };
+}
+
+function onUpdate(s) {
+  data = toCountries(s);
+  const open = new Set([...document.querySelectorAll('details[open]')].map(d => d.dataset.cc));
+  $('list').innerHTML = data.countries.map(c => `
+    <details data-cc="${esc(c.cc)}" ${open.has(c.cc) ? 'open' : ''}>
+      <summary>
+        <img src="https://flagcdn.com/24x18/${esc(c.cc)}.png" alt="">
+        <b>${esc(c.country)}</b>
+        <span class="n">${c.count} nodes</span>
+        <button data-ips="${esc(c.ips.join('\n'))}">copy</button>
+      </summary>
+      <div class="ips">${c.ips.map(ip => `<span>${esc(ip)}</span>`).join('')}</div>
+    </details>`).join('');
+  $('total').textContent = data.countries.reduce((a, c) => a + c.count, 0);
+  $('countries').textContent = data.countries.length;
+  $('changed').textContent = t(data.updated);
+  setDot(s.lastError);
+}
+
+function setDot(err) { $('dot').className = 'dot ' + (err ? 'err' : 'live'); $('dot').title = err || 'live'; }
+
+$('list').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  e.preventDefault();  // don't toggle the <details>
+  navigator.clipboard.writeText(b.dataset.ips); b.textContent = '✓'; setTimeout(() => b.textContent = 'copy', 1000);
+};
+$('json').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }));
+  a.download = 'ips.json'; a.click();
+};
+
+if (window.STATIC) {
+  const load = () => fetch('ips.json?t=' + Date.now()).then(r => r.json()).then(onUpdate)
+    .catch(() => setDot('could not load ips.json'));
+  load(); setInterval(load, 5 * 60 * 1000);
+} else {
+  const es = new EventSource('/events');
+  es.addEventListener('update', e => onUpdate(JSON.parse(e.data)));
+  es.addEventListener('heartbeat', e => setDot(JSON.parse(e.data).lastError));
+  es.onerror = () => setDot('disconnected from server');
+}
+</script>
+</body>
+</html>
