@@ -1116,42 +1116,6 @@
     }
   },
   {
-    "tag": "fi-hel-wg-201",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.155",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "fi-hel-wg-202",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.194",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "fi-hel-wg-203",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.210",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
     "tag": "fr-mrs-wg-001",
     "protocol": "socks",
     "settings": {
@@ -1446,18 +1410,6 @@
       "servers": [
         {
           "address": "10.124.1.26",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "de-fra-wg-005",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.240",
           "port": 1080
         }
       ]
