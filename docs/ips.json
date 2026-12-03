@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:51:34.092Z",
+  "updated": "2026-12-03T02:30:02.683Z",
   "port": 1080,
   "countries": [
     {
@@ -789,7 +789,7 @@
     {
       "cc": "jp",
       "country": "Japan",
-      "count": 7,
+      "count": 9,
       "ips": [
         {
           "node": "jp-osa-wg-101",
@@ -806,6 +806,14 @@
         {
           "node": "jp-tyo-wg-001",
           "ip": "10.124.1.218"
+        },
+        {
+          "node": "jp-tyo-wg-101",
+          "ip": "10.124.0.201"
+        },
+        {
+          "node": "jp-tyo-wg-102",
+          "ip": "10.124.0.229"
         },
         {
           "node": "jp-tyo-wg-201",
@@ -1200,7 +1208,7 @@
     {
       "cc": "se",
       "country": "Sweden",
-      "count": 33,
+      "count": 32,
       "ips": [
         {
           "node": "se-got-wg-001",
@@ -1241,10 +1249,6 @@
         {
           "node": "se-mma-wg-004",
           "ip": "10.124.0.28"
-        },
-        {
-          "node": "se-mma-wg-005",
-          "ip": "10.124.0.185"
         },
         {
           "node": "se-mma-wg-011",
@@ -1432,7 +1436,7 @@
     {
       "cc": "gb",
       "country": "UK",
-      "count": 17,
+      "count": 19,
       "ips": [
         {
           "node": "gb-lon-wg-001",
@@ -1497,6 +1501,14 @@
         {
           "node": "gb-mnc-wg-002",
           "ip": "10.124.0.32"
+        },
+        {
+          "node": "gb-mnc-wg-003",
+          "ip": "10.124.0.34"
+        },
+        {
+          "node": "gb-mnc-wg-004",
+          "ip": "10.124.0.88"
         },
         {
           "node": "gb-mnc-wg-202",

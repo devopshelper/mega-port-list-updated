@@ -1896,6 +1896,30 @@
     }
   },
   {
+    "tag": "jp-tyo-wg-101",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.201",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "jp-tyo-wg-102",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.229",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "jp-tyo-wg-201",
     "protocol": "socks",
     "settings": {
@@ -2844,18 +2868,6 @@
     }
   },
   {
-    "tag": "se-mma-wg-005",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.185",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
     "tag": "se-mma-wg-011",
     "protocol": "socks",
     "settings": {
@@ -3522,6 +3534,30 @@
       "servers": [
         {
           "address": "10.124.0.32",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "gb-mnc-wg-003",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.34",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "gb-mnc-wg-004",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.88",
           "port": 1080
         }
       ]
