@@ -5160,6 +5160,42 @@
     }
   },
   {
+    "tag": "us-pdx-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.1",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-pdx-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.230",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-pdx-wg-003",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.238",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "us-phx-wg-201",
     "protocol": "socks",
     "settings": {
