@@ -4008,42 +4008,6 @@
     }
   },
   {
-    "tag": "us-dal-wg-001",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.27",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-dal-wg-002",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.43",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-dal-wg-003",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.44",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
     "tag": "us-dal-wg-401",
     "protocol": "socks",
     "settings": {
