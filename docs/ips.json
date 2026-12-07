@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:06:14.033Z",
+  "updated": "2026-12-07T13:39:09.384Z",
   "port": 1080,
   "countries": [
     {
@@ -447,7 +447,7 @@
     {
       "cc": "fi",
       "country": "Finland",
-      "count": 7,
+      "count": 10,
       "ips": [
         {
           "node": "fi-hel-wg-001",
@@ -476,14 +476,34 @@
         {
           "node": "fi-hel-wg-104",
           "ip": "10.124.2.56"
+        },
+        {
+          "node": "fi-hel-wg-201",
+          "ip": "10.124.0.155"
+        },
+        {
+          "node": "fi-hel-wg-202",
+          "ip": "10.124.0.194"
+        },
+        {
+          "node": "fi-hel-wg-203",
+          "ip": "10.124.0.210"
         }
       ]
     },
     {
       "cc": "fr",
       "country": "France",
-      "count": 11,
+      "count": 13,
       "ips": [
+        {
+          "node": "fr-bod-wg-001",
+          "ip": "10.124.1.63"
+        },
+        {
+          "node": "fr-bod-wg-002",
+          "ip": "10.124.1.64"
+        },
         {
           "node": "fr-mrs-wg-001",
           "ip": "10.124.0.45"
@@ -1534,7 +1554,7 @@
     {
       "cc": "us",
       "country": "USA",
-      "count": 192,
+      "count": 197,
       "ips": [
         {
           "node": "us-atl-wg-001",
@@ -1671,6 +1691,14 @@
         {
           "node": "us-chi-wg-316",
           "ip": "10.124.2.79"
+        },
+        {
+          "node": "us-dal-wg-001",
+          "ip": "10.124.0.142"
+        },
+        {
+          "node": "us-dal-wg-003",
+          "ip": "10.124.0.200"
         },
         {
           "node": "us-dal-wg-401",
@@ -2043,6 +2071,18 @@
         {
           "node": "us-nyc-wg-808",
           "ip": "10.124.1.166"
+        },
+        {
+          "node": "us-okc-wg-001",
+          "ip": "10.124.0.27"
+        },
+        {
+          "node": "us-okc-wg-002",
+          "ip": "10.124.0.43"
+        },
+        {
+          "node": "us-okc-wg-003",
+          "ip": "10.124.0.44"
         },
         {
           "node": "us-pdx-wg-001",
