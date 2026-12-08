@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:39:09.384Z",
+  "updated": "2026-12-08T07:39:25.553Z",
   "port": 1080,
   "countries": [
     {
@@ -494,7 +494,7 @@
     {
       "cc": "fr",
       "country": "France",
-      "count": 13,
+      "count": 12,
       "ips": [
         {
           "node": "fr-bod-wg-001",
@@ -507,10 +507,6 @@
         {
           "node": "fr-mrs-wg-001",
           "ip": "10.124.0.45"
-        },
-        {
-          "node": "fr-mrs-wg-002",
-          "ip": "10.124.1.183"
         },
         {
           "node": "fr-par-wg-001",

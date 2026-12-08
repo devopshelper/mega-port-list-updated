@@ -1188,18 +1188,6 @@
     }
   },
   {
-    "tag": "fr-mrs-wg-002",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.1.183",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
     "tag": "fr-par-wg-001",
     "protocol": "socks",
     "settings": {
