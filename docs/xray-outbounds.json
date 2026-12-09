@@ -2712,6 +2712,30 @@
     }
   },
   {
+    "tag": "si-lju-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.248",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "si-lju-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.249",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "za-jnb-wg-001",
     "protocol": "socks",
     "settings": {
