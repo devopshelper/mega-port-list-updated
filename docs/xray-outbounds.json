@@ -3480,6 +3480,18 @@
     }
   },
   {
+    "tag": "gb-glw-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.247",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "gb-lon-wg-001",
     "protocol": "socks",
     "settings": {
