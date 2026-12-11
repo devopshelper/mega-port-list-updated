@@ -2556,6 +2556,30 @@
     }
   },
   {
+    "tag": "pt-lis-wg-301",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.1.75",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "pt-lis-wg-302",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.1.76",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "ro-buh-wg-011",
     "protocol": "socks",
     "settings": {
@@ -2754,6 +2778,18 @@
       "servers": [
         {
           "address": "10.124.2.60",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "es-bcn-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.252",
           "port": 1080
         }
       ]
@@ -3474,6 +3510,18 @@
       "servers": [
         {
           "address": "10.124.1.72",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "gb-glw-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.246",
           "port": 1080
         }
       ]

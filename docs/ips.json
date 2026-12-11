@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:24:32.849Z",
+  "updated": "2026-12-11T19:43:33.132Z",
   "port": 1080,
   "countries": [
     {
@@ -1087,7 +1087,7 @@
     {
       "cc": "pt",
       "country": "Portugal",
-      "count": 2,
+      "count": 4,
       "ips": [
         {
           "node": "pt-lis-wg-201",
@@ -1096,6 +1096,14 @@
         {
           "node": "pt-lis-wg-202",
           "ip": "10.124.0.199"
+        },
+        {
+          "node": "pt-lis-wg-301",
+          "ip": "10.124.1.75"
+        },
+        {
+          "node": "pt-lis-wg-302",
+          "ip": "10.124.1.76"
         }
       ]
     },
@@ -1212,8 +1220,12 @@
     {
       "cc": "es",
       "country": "Spain",
-      "count": 10,
+      "count": 11,
       "ips": [
+        {
+          "node": "es-bcn-wg-001",
+          "ip": "10.124.0.252"
+        },
         {
           "node": "es-bcn-wg-101",
           "ip": "10.124.0.33"
@@ -1487,8 +1499,12 @@
     {
       "cc": "gb",
       "country": "UK",
-      "count": 20,
+      "count": 21,
       "ips": [
+        {
+          "node": "gb-glw-wg-001",
+          "ip": "10.124.0.246"
+        },
         {
           "node": "gb-glw-wg-002",
           "ip": "10.124.0.247"
