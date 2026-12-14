@@ -1932,12 +1932,12 @@
     }
   },
   {
-    "tag": "jp-tyo-wg-001",
+    "tag": "jp-tyo-wg-002",
     "protocol": "socks",
     "settings": {
       "servers": [
         {
-          "address": "10.124.1.218",
+          "address": "10.124.1.217",
           "port": 1080
         }
       ]
@@ -3246,18 +3246,6 @@
       "servers": [
         {
           "address": "10.124.0.79",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "se-sto-wg-206",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.0.115",
           "port": 1080
         }
       ]
