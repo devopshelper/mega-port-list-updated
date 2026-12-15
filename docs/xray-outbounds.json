@@ -288,6 +288,54 @@
     }
   },
   {
+    "tag": "au-syd-wg-301",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.70",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "au-syd-wg-302",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.71",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "au-syd-wg-303",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.72",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "au-syd-wg-304",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.73",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "at-vie-wg-001",
     "protocol": "socks",
     "settings": {
@@ -2208,6 +2256,30 @@
     }
   },
   {
+    "tag": "nl-ams-wg-401",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.236",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "nl-ams-wg-402",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.1.48",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "nz-akl-wg-301",
     "protocol": "socks",
     "settings": {
@@ -2790,6 +2862,18 @@
       "servers": [
         {
           "address": "10.124.0.252",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "es-bcn-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.253",
           "port": 1080
         }
       ]
@@ -4476,6 +4560,30 @@
     }
   },
   {
+    "tag": "us-det-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.16",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-det-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.23",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "us-hou-wg-001",
     "protocol": "socks",
     "settings": {
@@ -5838,6 +5946,30 @@
       "servers": [
         {
           "address": "10.124.1.107",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-sfo-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.1.14",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-sfo-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.1.15",
           "port": 1080
         }
       ]

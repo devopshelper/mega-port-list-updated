@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:28:17.582Z",
+  "updated": "2026-12-15T23:18:12.663Z",
   "port": 1080,
   "countries": [
     {
@@ -43,7 +43,7 @@
     {
       "cc": "au",
       "country": "Australia",
-      "count": 18,
+      "count": 22,
       "ips": [
         {
           "node": "au-adl-wg-301",
@@ -116,6 +116,22 @@
         {
           "node": "au-syd-wg-104",
           "ip": "10.124.0.211"
+        },
+        {
+          "node": "au-syd-wg-301",
+          "ip": "10.124.2.70"
+        },
+        {
+          "node": "au-syd-wg-302",
+          "ip": "10.124.2.71"
+        },
+        {
+          "node": "au-syd-wg-303",
+          "ip": "10.124.2.72"
+        },
+        {
+          "node": "au-syd-wg-304",
+          "ip": "10.124.2.73"
         }
       ]
     },
@@ -886,7 +902,7 @@
     {
       "cc": "nl",
       "country": "Netherlands",
-      "count": 11,
+      "count": 13,
       "ips": [
         {
           "node": "nl-ams-wg-004",
@@ -931,6 +947,14 @@
         {
           "node": "nl-ams-wg-303",
           "ip": "10.124.1.121"
+        },
+        {
+          "node": "nl-ams-wg-401",
+          "ip": "10.124.0.236"
+        },
+        {
+          "node": "nl-ams-wg-402",
+          "ip": "10.124.1.48"
         }
       ]
     },
@@ -1220,11 +1244,15 @@
     {
       "cc": "es",
       "country": "Spain",
-      "count": 11,
+      "count": 12,
       "ips": [
         {
           "node": "es-bcn-wg-001",
           "ip": "10.124.0.252"
+        },
+        {
+          "node": "es-bcn-wg-002",
+          "ip": "10.124.0.253"
         },
         {
           "node": "es-bcn-wg-101",
@@ -1601,7 +1629,7 @@
     {
       "cc": "us",
       "country": "USA",
-      "count": 197,
+      "count": 201,
       "ips": [
         {
           "node": "us-atl-wg-001",
@@ -1834,6 +1862,14 @@
         {
           "node": "us-den-wg-208",
           "ip": "10.124.1.38"
+        },
+        {
+          "node": "us-det-wg-001",
+          "ip": "10.124.0.16"
+        },
+        {
+          "node": "us-det-wg-002",
+          "ip": "10.124.0.23"
         },
         {
           "node": "us-hou-wg-001",
@@ -2290,6 +2326,14 @@
         {
           "node": "us-sea-wg-408",
           "ip": "10.124.1.107"
+        },
+        {
+          "node": "us-sfo-wg-001",
+          "ip": "10.124.1.14"
+        },
+        {
+          "node": "us-sfo-wg-002",
+          "ip": "10.124.1.15"
         },
         {
           "node": "us-sjc-wg-001",
