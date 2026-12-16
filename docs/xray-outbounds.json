@@ -480,6 +480,42 @@
     }
   },
   {
+    "tag": "br-sao-wg-301",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.1.212",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "br-sao-wg-302",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.2",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "br-sao-wg-304",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.52",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "bg-sof-wg-001",
     "protocol": "socks",
     "settings": {
@@ -2412,54 +2448,6 @@
     }
   },
   {
-    "tag": "no-svg-wg-001",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.38",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "no-svg-wg-002",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.39",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "no-svg-wg-003",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.40",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "no-svg-wg-004",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.41",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
     "tag": "pe-lim-wg-001",
     "protocol": "socks",
     "settings": {
@@ -3978,6 +3966,30 @@
       "servers": [
         {
           "address": "10.124.1.137",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-bos-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.85",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-bos-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.126",
           "port": 1080
         }
       ]
@@ -6246,6 +6258,30 @@
       "servers": [
         {
           "address": "10.124.0.251",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-uyk-wg-201",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.29",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "us-uyk-wg-202",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.0.169",
           "port": 1080
         }
       ]
