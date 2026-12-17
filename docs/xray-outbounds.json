@@ -2448,6 +2448,54 @@
     }
   },
   {
+    "tag": "no-svg-wg-001",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.38",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "no-svg-wg-002",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.39",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "no-svg-wg-003",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.40",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
+    "tag": "no-svg-wg-004",
+    "protocol": "socks",
+    "settings": {
+      "servers": [
+        {
+          "address": "10.124.2.41",
+          "port": 1080
+        }
+      ]
+    }
+  },
+  {
     "tag": "pe-lim-wg-001",
     "protocol": "socks",
     "settings": {
@@ -4638,102 +4686,6 @@
       "servers": [
         {
           "address": "10.124.1.195",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-001",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.1.243",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-002",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.108",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-003",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.109",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-004",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.110",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-005",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.111",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-006",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.112",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-007",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.113",
-          "port": 1080
-        }
-      ]
-    }
-  },
-  {
-    "tag": "us-lax-wg-008",
-    "protocol": "socks",
-    "settings": {
-      "servers": [
-        {
-          "address": "10.124.2.114",
           "port": 1080
         }
       ]
